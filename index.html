@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Human Advisor AI — The Human Side of AI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ══════════════════════════════
+     NAV
+══════════════════════════════ -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <div class="nav__logo" onclick="go('home')" style="gap:0">
+      <span style="font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:#fff;letter-spacing:-.02em;line-height:1;">Human<br><span style="color:#C8920A;">Advisor AI</span></span>
+      </div>
+    <ul class="nav__links">
+      <li><a onclick="go('home')" id="nl-home" class="on">Home</a></li>
+      <li><a onclick="go('about')" id="nl-about">About</a></li>
+      <li><a onclick="go('clients')" id="nl-clients">How It Works</a></li>
+      <li><a onclick="go('pricing')" id="nl-pricing">Pricing</a></li>
+      <li><a onclick="go('contact')" id="nl-contact">Contact</a></li>
+    </ul>
+    <div class="nav__right">
+      <a onclick="go('contact')" class="btn btn-ghost btn-sm" style="cursor:pointer">Book Assessment</a>
+      <a onclick="go('contact')" class="btn btn-gold btn-sm" style="cursor:pointer">Get Started</a>
+    </div>
+    <button class="nav__hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="nav__mobile" id="mobileMenu">
+  <a onclick="goMobile('home')">Home</a>
+  <a onclick="goMobile('about')">About</a>
+  <a onclick="goMobile('clients')">How It Works</a>
+  <a onclick="goMobile('pricing')">Pricing</a>
+  <a onclick="goMobile('contact')">Contact</a>
+  <div style="display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:8px;width:100%;max-width:280px;">
+    <a onclick="goMobile('contact')" style="display:block;width:100%;text-align:center;padding:14px 32px;border-radius:6px;font-family:'Outfit',sans-serif;font-size:15px;font-weight:600;color:#C8920A;border:2px solid #C8920A;cursor:pointer;box-sizing:border-box;">Book Assessment</a>
+    <a onclick="goMobile('contact')" class="nav__mobile-cta" style="width:100%;box-sizing:border-box;">Book Free Assessment</a>
+  </div>
+</div>
+
+<!-- ══════════════════════════════
+     HOME PAGE
+══════════════════════════════ -->
+<div class="pg on" id="pg-home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__grid"></div>
+    <div class="hero__inner">
+      <div>
+
+        <h1 class="hero__h1">
+          AI Expertise.<br>
+          <em>Human Guidance.</em>
+        </h1>
+        <div class="hero__sub" style="display:flex;flex-direction:column;gap:14px;">
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            
+            <p style="margin:0;"><strong style="color:var(--ink);font-weight:700;">Local AI Advisors.</strong> Experts in your region who understand your market, your challenges, and your competitive landscape — available to guide you every step of the way.</p>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            
+            <p style="margin:0;"><strong style="color:var(--ink);font-weight:700;">AI Experience in Your Industry.</strong> Our advisors bring deep, vertical-specific knowledge so every recommendation is grounded in the realities of your business — not generic AI advice.</p>
+          </div>
+          <div style="display:flex;align-items:flex-start;gap:12px;">
+            
+            <p style="margin:0;"><strong style="color:var(--ink);font-weight:700;">Best AI Vetted Companies.</strong> Access our curated marketplace of 50+ rigorously qualified AI vendors — every one tested, certified, and proven at your scale.</p>
+          </div>
+        </div>
+        <div class="hero__btns">
+          <a onclick="go('contact')" class="btn btn-gold btn-lg" style="cursor:pointer">
+            Book Free Assessment
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+          <a onclick="go('clients')" class="btn btn-outline btn-lg" style="cursor:pointer">See How It Works</a>
+        </div>
+        <div class="hero__proof">
+          <div class="hero__stat"><span class="hero__stat-n">200K+</span><span class="hero__stat-l">Mid-Market Companies We Serve</span></div>
+          <div class="hero__stat-div"></div>
+          <div class="hero__stat"><span class="hero__stat-n">50+</span><span class="hero__stat-l">Vetted AI Vendors</span></div>
+          <div class="hero__stat-div"></div>
+          <div class="hero__stat"><span class="hero__stat-n">20</span><span class="hero__stat-l">Industry Verticals</span></div>
+          <div class="hero__stat-div"></div>
+          <div class="hero__stat"><span class="hero__stat-n">45 min</span><span class="hero__stat-l">Free Assessment</span></div>
+        </div>
+      </div>
+
+      <!-- Hero Visual -->
+      <div class="hero__vis" style="position:relative;padding:20px 0;margin-top:-98px">
+        <div style="position:relative;border-radius:16px;overflow:hidden;box-shadow:0 28px 72px rgba(11,22,40,.18);">
+          <div style="width:100%;height:420px;border-radius:16px;background:linear-gradient(135deg,#1E2E45 0%,#0B1628 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;">
+      <div style="font-size:48px;">🤝</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:22px;color:#E8C048;font-weight:600;">Expert AI Advisory</div>
+      <div style="font-size:13px;color:rgba(255,255,255,.5);">Connecting you with vetted AI vendors</div>
+    </div>
+          <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(11,22,40,.6) 0%,transparent 50%);border-radius:16px;"></div>
+          <div style="position:absolute;bottom:24px;left:24px;right:24px;">
+            <div style="background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-radius:10px;padding:16px 20px;display:flex;align-items:center;gap:14px;box-shadow:0 8px 24px rgba(0,0,0,.12);">
+              <div style="width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#C8920A,#E8C048);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0;">🎯</div>
+              <div>
+                <div style="font-size:13px;font-weight:700;color:#0B1628;">AI Vendor Match Report Ready</div>
+                <div style="font-size:12px;color:#6B7E94;margin-top:2px;">3 best-fit vendors identified · 94% match</div>
+              </div>
+              <div style="margin-left:auto;background:#C8920A;color:#fff;font-size:11px;font-weight:700;padding:5px 12px;border-radius:100px;">View</div>
+            </div>
+          </div>
+        </div>
+        <div class="hv-float hv-float-1" style="background:rgba(11,22,40,.92);border:1px solid rgba(200,146,10,.3);">
+          <div class="hv-float-lbl">Qualification Standard</div>
+          <div class="hv-float-val">Rigorous</div>
+          <div class="hv-float-sub">Only best-in-class qualify</div>
+        </div>
+        <div class="hv-card" style="display:none">
+          <div class="hv-top">
+            <div class="hv-lbl">AI Vendor Match Report</div>
+            <div class="hv-status"><div class="hv-dot"></div>Analysis complete</div>
+          </div>
+          <div class="hv-title">Manufacturing Co. — Operations AI</div>
+          <div class="hv-co">Tier 2 Automotive · 220 employees · Q1 2026</div>
+          <div class="hv-divider"></div>
+          <div class="hv-section-lbl">Top Matched Vendors — Qualified &amp; Vetted</div>
+          <div class="hv-vendors">
+            <div class="hv-vendor">
+              <div><div class="hv-vendor-name">SentinelOne AI</div><div class="hv-vendor-cat">Cybersecurity · Predictive Threat</div></div>
+              <div class="hv-match"><div class="hv-match-bar"><div class="hv-match-fill" style="width:94%"></div></div><div class="hv-match-pct">94%</div></div>
+            </div>
+            <div class="hv-vendor">
+              <div><div class="hv-vendor-name">Rippling</div><div class="hv-vendor-cat">HR &amp; Workforce AI</div></div>
+              <div class="hv-match"><div class="hv-match-bar"><div class="hv-match-fill" style="width:88%"></div></div><div class="hv-match-pct">88%</div></div>
+            </div>
+            <div class="hv-vendor">
+              <div><div class="hv-vendor-name">Gong</div><div class="hv-vendor-cat">Revenue Intelligence AI</div></div>
+              <div class="hv-match"><div class="hv-match-bar"><div class="hv-match-fill" style="width:81%"></div></div><div class="hv-match-pct">81%</div></div>
+            </div>
+          </div>
+          <div class="hv-divider"></div>
+          <div style="font-size:12px;color:rgba(255,255,255,.35)">All vendors passed HA-AI qualification · 3-5 vetted options per category</div>
+        </div><!-- end hidden hv-card -->
+      </div>
+    </div>
+  </section>
+
+  <!-- THE PROBLEM -->
+  <section class="problem">
+    <div class="wrap">
+      <div class="problem__grid">
+        <div>
+          <div class="tag" style="margin-bottom:24px">The Challenge</div>
+          <blockquote class="problem__q">
+            "The AI market has thousands of tools. Most companies don't know<em> which ones are actually right for them.</em>"
+          </blockquote>
+          <div style="margin-top:36px;border-radius:14px;overflow:hidden;box-shadow:0 12px 40px rgba(11,22,40,.12);position:relative;">
+            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=640&q=80&auto=format&fit=crop" 
+                 alt="Confused team at whiteboard" 
+                 style="width:100%;height:280px;object-fit:cover;display:block;">
+            <div style="position:absolute;inset:0;background:linear-gradient(to top,rgba(11,22,40,.55) 0%,transparent 55%);"></div>
+            <div style="position:absolute;bottom:18px;left:20px;right:20px;text-align:center;">
+              <p style="margin:0;font-size:13px;color:#FFFFFF;font-style:italic;line-height:1.5;background:#0B1628;border-radius:10px;padding:12px 16px;display:inline-block;">"We had 14 AI vendors on our shortlist and had no idea which company to choose — until we worked with Human Advisor AI."</p>
+            </div>
+          </div>
+        </div>
+        <div class="problem__body">
+          <p>There are over 200,000 companies in the US with 50–500 employees that need AI to remain competitive. The challenge isn't finding AI tools — it's finding the <strong>right</strong> AI tools for your specific business, industry, and stage of growth.</p>
+          <p>Every vendor claims to be the best solution. Every demo looks impressive. But fit depends on your data environment, your team's capabilities, your integration requirements, and the specific outcomes you need. <strong>Most companies have no way to evaluate that objectively.</strong></p>
+          <p>Human Advisor AI solves this. We are the trusted local AI advisor — the expert who understands your business deeply, navigates the vendor landscape on your behalf, and guides you from confusion to confident, well-matched AI deployment. We are your AI department — without the overhead of building one internally.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO WE SERVE -->
+  <section class="who">
+    <div class="wrap">
+      <div class="sh" style="margin-bottom:0">
+        <div class="tag" style="justify-content:center;margin-bottom:14px">Who We Serve</div>
+        <h2 class="sh-title">Built for companies 50–500 employees.</h2>
+        <p class="sh-sub" style="color:var(--text-l)">Large enough to have real AI needs and real budget. Too small to have an internal AI team. That's exactly who we were built for.</p>
+      </div>
+      <!-- People photo strip -->
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:48px 0 0;padding-bottom:56px;border-bottom:1px solid var(--stone);">
+        <div style="position:relative;border-radius:12px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?w=400&q=80&auto=format&fit=crop&crop=face" alt="Healthcare providers" style="width:100%;height:220px;object-fit:cover;object-position:top;display:block;">
+          <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(11,22,40,.75),transparent);padding:16px 14px 14px;">
+            <div style="font-size:12px;font-weight:700;color:#fff;">AI Starter</div>
+            <div style="font-size:11px;color:rgba(255,255,255,.7);">Healthcare · 120 employees</div>
+          </div>
+        </div>
+        <div style="position:relative;border-radius:12px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&q=80&auto=format&fit=crop" alt="Manufacturing facility interior" style="width:100%;height:220px;object-fit:cover;object-position:center;display:block;">
+          <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(11,22,40,.75),transparent);padding:16px 14px 14px;">
+            <div style="font-size:12px;font-weight:700;color:#fff;">AI Frustrated</div>
+            <div style="font-size:11px;color:rgba(255,255,255,.7);">Manufacturing · 280 employees</div>
+          </div>
+        </div>
+        <div style="position:relative;border-radius:12px;overflow:hidden;">
+          <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400&q=80&auto=format&fit=crop&crop=face" alt="Business professional" style="width:100%;height:220px;object-fit:cover;object-position:top;display:block;">
+          <div style="position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(11,22,40,.75),transparent);padding:16px 14px 14px;">
+            <div style="font-size:12px;font-weight:700;color:#fff;">AI Scaling</div>
+            <div style="font-size:11px;color:rgba(255,255,255,.7);">Retail · 450 employees</div>
+          </div>
+        </div>
+      </div>
+      <div class="who-grid" style="margin-top:48px;">
+        <div class="who-card">
+          <div class="who-ico">🚀</div>
+          <div class="who-title">AI Starters</div>
+          <p class="who-desc">Your company knows it needs AI but doesn't know where to begin. The market is overwhelming. Vendors are pushing products. You need a trusted expert to cut through the noise and show you the 2–3 applications that will deliver real ROI for your business — not the flashiest demo.</p>
+        </div>
+        <div class="who-card">
+          <div class="who-ico">🔧</div>
+          <div class="who-title">AI Frustrated</div>
+          <p class="who-desc">You've already deployed some AI tools and they're not delivering the results the vendor promised. You may have the wrong tool, the wrong implementation, or a data readiness problem that nobody identified before you bought. We diagnose what's broken and fix the strategy.</p>
+        </div>
+        <div class="who-card">
+          <div class="who-ico">📈</div>
+          <div class="who-title">AI Scaling</div>
+          <p class="who-desc">You have AI working in one area of your business and you're ready to expand it systematically. You need a strategic advisor who can map your full AI roadmap, sequence deployments intelligently, and ensure each new application builds on — rather than conflicts with — what you've already built.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW WE FIND THE RIGHT AI -->
+  <section class="process" style="padding:112px 0">
+    <div class="wrap">
+      <div class="sh" style="margin-bottom:64px">
+        <div class="tag" style="justify-content:center;margin-bottom:14px">Our Process</div>
+        <h2 class="sh-title">How our <strong>AI advisors</strong> match your business<br>with the best <strong>AI company</strong></h2>
+        <p class="sh-sub" style="color:var(--text-l)">Simple. Human. Proven.</p>
+      </div>
+
+      <!-- Visual Flow -->
+      <div class="process-flow-grid">
+
+        <!-- Step 1 -->
+        <div class="process-flow-step">
+          <div style="width:72px;height:72px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;box-shadow:0 8px 24px rgba(11,22,40,.2);">
+            <span style="font-size:28px;">🏢</span>
+          </div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;color:var(--ink);margin-bottom:6px;">Your Business</div>
+          <div style="font-size:13px;color:var(--text-l);line-height:1.5;">You share your goals,<br>industry &amp; challenges</div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="process-flow-arrow">
+          <div style="color:var(--gold-d);font-size:22px;font-weight:300;">→</div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="process-flow-step">
+          <div style="width:72px;height:72px;border-radius:50%;overflow:hidden;margin:0 auto 16px;box-shadow:0 8px 24px rgba(200,146,10,.3);border:3px solid var(--gold);">
+            <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?w=150&q=80&auto=format&fit=crop&crop=face" alt="AI Advisor" style="width:100%;height:100%;object-fit:cover;display:block;">
+          </div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;color:var(--ink);margin-bottom:6px;">Your AI Advisor</div>
+          <div style="font-size:13px;color:var(--text-l);line-height:1.5;">Local expert with deep<br>industry knowledge</div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="process-flow-arrow">
+          <div style="color:var(--gold-d);font-size:22px;font-weight:300;">→</div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="process-flow-step">
+          <div style="width:72px;height:72px;border-radius:50%;background:var(--ink);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;box-shadow:0 8px 24px rgba(11,22,40,.2);">
+            <span style="font-size:28px;">🔍</span>
+          </div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;color:var(--ink);margin-bottom:6px;">Vetted Marketplace</div>
+          <div style="font-size:13px;color:var(--text-l);line-height:1.5;">50+ pre-qualified AI<br>companies evaluated</div>
+        </div>
+
+        <!-- Arrow -->
+        <div class="process-flow-arrow">
+          <div style="color:var(--gold-d);font-size:22px;font-weight:300;">→</div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="process-flow-step">
+          <div style="width:72px;height:72px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;box-shadow:0 8px 24px rgba(200,146,10,.3);">
+            <span style="font-size:28px;">✅</span>
+          </div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:700;color:var(--ink);margin-bottom:6px;">Your Best Match</div>
+          <div style="font-size:13px;color:var(--text-l);line-height:1.5;">3–5 perfect-fit AI<br>companies for you</div>
+        </div>
+
+      </div>
+
+      <!-- 4 detail cards below -->
+      <div class="process-steps">
+        <div class="ps">
+          <div class="ps__n">01</div>
+          <div class="ps__ico">🔍</div>
+          <div class="ps__title">Discovery &amp; Diagnosis</div>
+          <p class="ps__desc">A 45-minute deep-dive into your business — your pain points, tech stack, team capabilities, and goals. We listen first, recommend second.</p>
+        </div>
+        <div class="ps">
+          <div class="ps__n">02</div>
+          <div class="ps__ico">📋</div>
+          <div class="ps__title">AI Needs Assessment</div>
+          <p class="ps__desc">We map your business processes to AI opportunity areas and rank them by ROI potential, implementation complexity, and readiness.</p>
+        </div>
+        <div class="ps">
+          <div class="ps__n">03</div>
+          <div class="ps__ico">🎯</div>
+          <div class="ps__title">Vendor Matching</div>
+          <p class="ps__desc">Your advisor matches your needs against our 50+ vetted AI companies. You get 3–5 best-fit options — proven at your scale, in your industry.</p>
+        </div>
+        <div class="ps">
+          <div class="ps__n">04</div>
+          <div class="ps__ico">🤝</div>
+          <div class="ps__title">Ongoing Advisory</div>
+          <p class="ps__desc">We stay with you — negotiating on your behalf, overseeing implementation, and expanding your AI strategy as your business grows.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- VENDOR MARKETPLACE -->
+  <section class="marketplace">
+    <div class="wrap">
+      <div class="sh" style="position:relative;z-index:2;margin-bottom:0">
+        <div class="tag" style="justify-content:center;margin-bottom:14px">The HA-AI Vendor Marketplace</div>
+        <h2 class="sh-title">50+ AI vendors. Every one rigorously qualified.</h2>
+        <p class="sh-sub">We don't recommend any vendor off the street. Every company in our marketplace has passed our multi-stage qualification process.</p>
+      </div>
+      <div class="mp-intro">
+        <div class="mp-intro-left">
+          <h3 class="mp-intro-title">Our qualification process ensures<br><em>only the best make the list.</em></h3>
+          <div class="mp-intro-body">
+            <p>Any AI vendor can claim impressive results. We verify them. Before a vendor earns a place in the HA-AI Marketplace, they go through a comprehensive vetting process that tests their technology, their support model, their pricing integrity, and their track record with companies like yours.</p>
+            <p><strong>We update our marketplace continuously</strong> — adding new vendors as the AI landscape evolves, removing vendors that don't maintain our standards, and recertifying existing vendors annually.</p>
+          </div>
+          <div style="margin-top:32px;border-radius:14px;background:#1E2E45;padding:36px 32px;display:flex;align-items:center;gap:0;box-shadow:0 12px 40px rgba(11,22,40,.18);">
+            <div style="width:100%;height:64px;border-radius:inherit;background:linear-gradient(135deg,#1E2E45 0%,#0B1628 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;" aria-label="">
+      <div style="font-size:36px;">🏢</div>
+      <div style="font-size:12px;color:rgba(255,255,255,.4);font-family:'Outfit',sans-serif;"></div>
+    </div>
+            <div style="width:1px;height:52px;background:#C8920A;opacity:0.5;margin:0 24px;flex-shrink:0;"></div>
+            <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;font-weight:400;color:#C8920A;letter-spacing:5px;white-space:nowrap;">MARKETPLACE</span>
+          </div>
+        </div>
+        <div class="mp-qual">
+          <div class="mp-qual-item">
+            <div class="mp-qual-num">01</div>
+            <div>
+              <div class="mp-qual-title">Technology &amp; Performance Validation</div>
+              <div class="mp-qual-desc">We independently verify vendor ROI claims against documented customer outcomes — not demo environments or hand-picked case studies.</div>
+            </div>
+          </div>
+          <div class="mp-qual-item">
+            <div class="mp-qual-num">02</div>
+            <div>
+              <div class="mp-qual-title">Mid-Market Fit Assessment</div>
+              <div class="mp-qual-desc">We test whether the platform realistically operates at the 50–500 employee scale — integration requirements, onboarding complexity, and support responsiveness included.</div>
+            </div>
+          </div>
+          <div class="mp-qual-item">
+            <div class="mp-qual-num">03</div>
+            <div>
+              <div class="mp-qual-title">Industry Vertical Certification</div>
+              <div class="mp-qual-desc">Vendors are certified for specific industries. A healthcare AI vendor must demonstrate HIPAA compliance and clinical workflow integration — not just general AI capability.</div>
+            </div>
+          </div>
+          <div class="mp-qual-item">
+            <div class="mp-qual-num">04</div>
+            <div>
+              <div class="mp-qual-title">Ongoing Performance Monitoring</div>
+              <div class="mp-qual-desc">Qualified vendors are monitored through client feedback, support ticket resolution, and outcome tracking. Vendors that underperform lose their listing.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="sh" style="position:relative;z-index:2;margin-bottom:28px;text-align:left">
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:700;color:var(--ink);margin-bottom:6px">10 Major AI Categories</h3>
+        <p style="font-size:15px;color:var(--text-l);font-weight:300">Every major AI capability area covered — so whatever your business needs, we have qualified options ready.</p>
+      </div>
+      <div class="mp-cats">
+        <div class="mp-cat">
+          <div class="mp-cat-top">
+            <div class="mp-cat-icon">💼</div>
+            <div><div class="mp-cat-num">01</div><div class="mp-cat-title">AI Sales &amp; Revenue Intelligence</div></div>
+          </div>
+          <div class="mp-cat-vendors">HubSpot AI · Salesforce Einstein · Gong · Clari · Apollo</div>
+        </div>
+        <div class="mp-cat">
+          <div class="mp-cat-top">
+            <div class="mp-cat-icon">📣</div>
+            <div><div class="mp-cat-num">02</div><div class="mp-cat-title">AI Marketing Automation</div></div>
+          </div>
+          <div class="mp-cat-vendors">Jasper · Writer · ActiveCampaign · Klaviyo · Demandbase</div>
+        </div>
+        <div class="mp-cat">
+          <div class="mp-cat-top">
+            <div class="mp-cat-icon">⚙️</div>
+            <div><div class="mp-cat-num">03</div><div class="mp-cat-title">AI Workflow &amp; Process Automation</div></div>
+          </div>
+          <div class="mp-cat-vendors">Make · Microsoft Power Automate · UiPath · Automation Anywhere</div>
+        </div>
+        <div class="mp-cat">
+          <div class="mp-cat-top">
+            <div class="mp-cat-icon">🎧</div>
+            <div><div class="mp-cat-num">04</div><div class="mp-cat-title">AI Customer Service</div></div>
+          </div>
+          <div class="mp-cat-vendors">Intercom · Freshdesk AI · Zendesk AI · Ada · Salesforce Service Cloud</div>
+        </div>
+        <div class="mp-cat">
+          <div class="mp-cat-top">
+            <div class="mp-cat-icon">📊</div>
+            <div><div class="mp-cat-num">05</div><div class="mp-cat-title">AI Finance &amp; Business Intelligence</div></div>
+          </div>
+          <div class="mp-cat-vendors">Sage Intacct AI · Planful · Mosaic · Power BI · Tableau</div>
+        </div>
+        <div class="mp-cat">
+          <div class="mp-cat-top">
+            <div class="mp-cat-icon">👥</div>
+            <div><div class="mp-cat-num">06</div><div class="mp-cat-title">AI HR &amp; Talent Management</div></div>
+          </div>
+          <div class="mp-cat-vendors">Workday AI · Rippling · Greenhouse · Paradox · Leena AI</div>
+        </div>
+        <div class="mp-cat">
+          <div class="mp-cat-top">
+            <div class="mp-cat-icon">⚖️</div>
+            <div><div class="mp-cat-num">07</div><div class="mp-cat-title">AI Legal &amp; Compliance</div></div>
+          </div>
+          <div class="mp-cat-vendors">Ironclad · Clio · DocuSign CLM · Evisort · Relativity</div>
+        </div>
+        <div class="mp-cat">
+          <div class="mp-cat-top">
+            <div class="mp-cat-icon">🔒</div>
+            <div><div class="mp-cat-num">08</div><div class="mp-cat-title">AI Cybersecurity</div></div>
+          </div>
+          <div class="mp-cat-vendors">CrowdStrike AI · Darktrace · SentinelOne · Microsoft Defender AI</div>
+        </div>
+        <div class="mp-cat">
+          <div class="mp-cat-top">
+            <div class="mp-cat-icon">🗺️</div>
+            <div><div class="mp-cat-num">09</div><div class="mp-cat-title">AI Strategy &amp; Roadmapping</div></div>
+          </div>
+          <div class="mp-cat-vendors">Custom AI maturity assessments · Competitive intelligence tools</div>
+        </div>
+        <div class="mp-cat">
+          <div class="mp-cat-top">
+            <div class="mp-cat-icon">🎓</div>
+            <div><div class="mp-cat-num">10</div><div class="mp-cat-title">AI Training &amp; Adoption</div></div>
+          </div>
+          <div class="mp-cat-vendors">WalkMe · Whatfix · Loom AI · Custom LMS platforms</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERTICALS -->
+  <section class="verticals">
+    <div class="wrap">
+      <div class="sh" style="margin-bottom:52px">
+        <div class="tag" style="justify-content:center;margin-bottom:14px">Industry Expertise</div>
+        <h2 class="sh-title">We know your industry's AI landscape.</h2>
+        <p class="sh-sub" style="color:var(--text-l)">AI recommendations that ignore your industry's compliance requirements, integration realities, and specific vendor ecosystem are recommendations you can't trust. We specialize across 20 verticals.</p>
+      </div>
+      <div class="vert-grid">
+        <div class="vert"><span class="vert-ico">🏥</span>Healthcare &amp; Life Sciences</div>
+        <div class="vert"><span class="vert-ico">🏦</span>Financial Services</div>
+        <div class="vert"><span class="vert-ico">🛍️</span>Retail &amp; E-Commerce</div>
+        <div class="vert"><span class="vert-ico">🏭</span>Manufacturing</div>
+        <div class="vert"><span class="vert-ico">✈️</span>Aerospace &amp; Defense</div>
+        <div class="vert"><span class="vert-ico">📡</span>Telecommunications</div>
+        <div class="vert"><span class="vert-ico">🏗️</span>Real Estate &amp; Construction</div>
+        <div class="vert"><span class="vert-ico">🎓</span>Education &amp; EdTech</div>
+        <div class="vert"><span class="vert-ico">🔒</span>Cybersecurity &amp; Tech</div>
+        <div class="vert"><span class="vert-ico">🚚</span>Logistics &amp; Supply Chain</div>
+        <div class="vert"><span class="vert-ico">⚡</span>Energy &amp; Utilities</div>
+        <div class="vert"><span class="vert-ico">💼</span>Professional Services</div>
+        <div class="vert"><span class="vert-ico">🏨</span>Hospitality &amp; Travel</div>
+        <div class="vert"><span class="vert-ico">🚗</span>Automotive &amp; Mobility</div>
+        <div class="vert"><span class="vert-ico">🎬</span>Media &amp; Entertainment</div>
+        <div class="vert"><span class="vert-ico">💊</span>Pharma &amp; Biotech</div>
+        <div class="vert"><span class="vert-ico">🏛️</span>Government &amp; Public Sector</div>
+        <div class="vert"><span class="vert-ico">🌾</span>Agriculture &amp; Food</div>
+        <div class="vert"><span class="vert-ico">🛡️</span>Insurance</div>
+        <div class="vert"><span class="vert-ico">🔬</span>Research &amp; Development</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="results">
+    <div class="wrap">
+      <div class="sh" style="margin-bottom:60px;position:relative;z-index:2">
+        <div class="tag" style="justify-content:center;margin-bottom:14px">Client Outcomes</div>
+        <h2 class="sh-title">What happens when you have the right AI advisor</h2>
+        <p class="sh-sub">Companies that work with Human Advisor AI find the right tools faster, avoid costly missteps, and build AI strategies that actually stick.</p>
+      </div>
+      <div class="results-grid">
+        <div class="rc">
+          <div class="rc-tag">Manufacturing · $2.1M opportunity identified</div>
+          <p class="rc-quote">"Our advisor benchmarked us against 12 peer manufacturers and showed us exactly where we were falling behind. We had no idea $2.1M in operational efficiency was sitting there. Within 6 months of following the roadmap, we had two AI tools deployed and measurable results."</p>
+          <div class="rc-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=84&q=80&auto=format&fit=crop&crop=face" style="width:42px;height:42px;border-radius:50%;object-fit:cover;flex-shrink:0;" alt="Dana L.">
+            <div><div class="rc-name">Dana L.</div><div class="rc-role">COO, Tier 2 Automotive Supplier</div></div>
+          </div>
+        </div>
+        <div class="rc">
+          <div class="rc-tag">Healthcare · Avoided $400K failed deployment</div>
+          <p class="rc-quote">"We were about to sign a contract with a vendor that would have required EMR integrations we couldn't support. Our advisor caught it in the vendor matching phase. That 45-minute assessment saved us from a $400,000 implementation failure."</p>
+          <div class="rc-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=84&q=80&auto=format&fit=crop&crop=face" style="width:42px;height:42px;border-radius:50%;object-fit:cover;flex-shrink:0;" alt="Michael R.">
+            <div><div class="rc-name">Michael R.</div><div class="rc-role">VP Operations, Regional Health System</div></div>
+          </div>
+        </div>
+        <div class="rc">
+          <div class="rc-tag">Hospitality · $287K in savings year one</div>
+          <p class="rc-quote">"I didn't need someone to build AI for me — I needed someone to tell me which AI was right for my hotel. My advisor found a $28K/year solution that saved $287,000 in OTA commissions in year one. The ROI was immediate and the right-fit recommendation made all the difference."</p>
+          <div class="rc-author">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=84&q=80&auto=format&fit=crop&crop=face" style="width:42px;height:42px;border-radius:50%;object-fit:cover;flex-shrink:0;" alt="Theresa C.">
+            <div><div class="rc-name">Theresa C.</div><div class="rc-role">GM, Independent Hotel (80 rooms)</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band">
+    <div class="wrap"><div class="cta-inner">
+      <div class="tag" style="justify-content:center;margin-bottom:14px">Free. No obligation.</div>
+      <h2 class="cta-title">Find out which AI is actually right for your business.</h2>
+      <p class="cta-sub">45 minutes. We assess your business, benchmark you against your industry peers, and match you with the vendors most likely to deliver real results — at your scale, in your sector.</p>
+      <div class="cta-btns" style="justify-content:center;display:flex;">
+        <a onclick="go('contact')" class="btn btn-gold btn-lg" style="cursor:pointer">Book Free Assessment</a>
+        <a onclick="go('clients')" class="btn btn-lg" style="cursor:pointer;background:transparent;color:#FFFFFF;border:1.5px solid rgba(255,255,255,.5);" onmouseover="this.style.borderColor='#C8920A';this.style.color='#C8920A'" onmouseout="this.style.borderColor='rgba(255,255,255,.5)';this.style.color='#FFFFFF'">See How It Works</a>
+      </div>
+    </div></div>
+  </section>
+
+</div><!-- /home -->
+
+
+<!-- ══════════════════════════════
+     ABOUT PAGE
+══════════════════════════════ -->
+<div class="pg" id="pg-about">
+
+  <section class="pg-hero">
+    <div class="wrap"><div class="pg-hero__inner">
+      <div style="display:grid;grid-template-columns:1fr 480px;gap:64px;align-items:center;">
+        <div>
+          <div class="tag" style="margin-bottom:16px">Our Story</div>
+          <h1 class="pg-hero__title">The Human Side of AI</h1>
+          <p class="pg-hero__sub">We exist because 200,000 mid-market American companies need AI to stay competitive — and almost none of them have someone they can trust to guide them through it.</p>
+        </div>
+        <div style="border-radius:16px;overflow:hidden;box-shadow:0 24px 64px rgba(0,0,0,.4);">
+          <div style="width:100%;height:360px;border-radius:inherit;background:linear-gradient(135deg,#1E2E45 0%,#0B1628 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;" aria-label="Professional advisor in office">
+      <div style="font-size:36px;">🤝</div>
+      <div style="font-size:12px;color:rgba(255,255,255,.4);font-family:'Outfit',sans-serif;">Professional advisor in office</div>
+    </div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="manifesto">
+    <div class="wrap">
+      <div class="manifesto-grid">
+        <div class="manifesto-left">
+          <div class="tag" style="margin-bottom:20px">Why We Built This</div>
+          <blockquote class="manifesto-q">"Every company needs AI. Most have no idea <em>which AI is actually right for them.</em>"</blockquote>
+          <div style="margin-top:36px;border-radius:14px;overflow:hidden;box-shadow:0 12px 40px rgba(11,22,40,.12);">
+            <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=560&q=80&auto=format&fit=crop" 
+                 alt="Team collaboration" 
+                 style="width:100%;height:260px;object-fit:cover;display:block;">
+          </div>
+        </div>
+        <div class="manifesto-body">
+          <p>The AI market is genuinely overwhelming. There are thousands of tools, hundreds of vendors, and conflicting advice from people who all have something to sell. Mid-market companies — 50 to 500 employees, $5M to $150M in revenue — are caught in the middle: too large to ignore AI, too small to build an internal AI team.</p>
+          <p>Big consultancies price them out. Software vendors steer them toward whatever they sell. Freelancers deliver one-time projects with no accountability. IT firms cover infrastructure but not strategy. <strong>Nobody sits in the trusted advisor seat — independent, knowledgeable, and committed to that specific company's success.</strong></p>
+          <p>Human Advisor AI fills that gap. We train and deploy local AI advisors — professionals with deep industry knowledge and access to a curated, rigorously vetted marketplace of AI vendors — who serve as the AI department these companies cannot afford to build internally.</p>
+          <p>We call it the Human Side of AI: the trusted human relationship, at the center of every AI decision, ensuring that technology serves the business rather than the other way around.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="values">
+    <div class="wrap">
+      <div class="sh" style="margin-bottom:0">
+        <div class="tag" style="justify-content:center;margin-bottom:14px">What We Stand For</div>
+        <h2 class="sh-title">Three principles we never compromise</h2>
+      </div>
+      <div class="val-grid">
+        <div class="val">
+          <div class="val-n">Principle 01</div>
+          <div class="val-title">Rigorous Vendor Standards</div>
+          <p class="val-desc">Not every AI vendor belongs in our marketplace. We enforce a multi-stage qualification process that tests technology performance, mid-market fit, industry certification, and ongoing client outcomes. Vendors that underperform are removed. Our clients rely on the quality of that filter.</p>
+        </div>
+        <div class="val">
+          <div class="val-n">Principle 02</div>
+          <div class="val-title">Data Quality Before Platforms</div>
+          <p class="val-desc">95% of AI implementations fail because of data quality, not technology. We assess data readiness before recommending any platform. Sometimes the most valuable thing we do is tell a client to fix their data infrastructure first — before investing in AI tools that won't work on top of it.</p>
+        </div>
+        <div class="val">
+          <div class="val-n">Principle 03</div>
+          <div class="val-title">Outcomes, Not Activity</div>
+          <p class="val-desc">We measure our advisory performance by client ROI — not by number of vendors recommended, reports produced, or meetings held. Our retainer relationships are built around milestone accountability. If the AI investments we guide don't deliver, that's our problem to solve.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="diff">
+    <div class="wrap">
+      <div class="sh" style="margin-bottom:0">
+        <div class="tag" style="justify-content:center;margin-bottom:14px">The Comparison</div>
+        <h2 class="sh-title">How we fit vs. other options</h2>
+        <p class="sh-sub">We're not a software vendor, an IT firm, or a development agency. We're the strategic advisory layer that connects companies to the right solutions.</p>
+      </div>
+      <div class="compare-tbl-wrap">
+      <table class="compare-tbl">
+        <thead><tr><th>What you need</th><th>Other Options</th><th>Human Advisor AI</th></tr></thead>
+        <tbody>
+          <tr><td>Knows your specific industry's AI landscape</td><td class="nx">Generalist — rarely specialized</td><td class="ck">✓ 20 dedicated industry verticals</td></tr>
+          <tr><td>Evaluates vendors across the full AI market</td><td class="nx">Only recommends what they sell or build</td><td class="ck">✓ 50+ vetted vendors across 10 categories</td></tr>
+          <tr><td>Assesses your data readiness before recommending</td><td class="nx">Skipped — leads to failed implementations</td><td class="ck">✓ Data readiness audit is step one</td></tr>
+          <tr><td>Stays with you through implementation</td><td class="nx">One-time project — then gone</td><td class="ck">✓ Ongoing monthly advisory relationship</td></tr>
+          <tr><td>Serves companies with 50–500 employees</td><td class="nx">Too expensive (big firms) or too generic (freelancers)</td><td class="ck">✓ Built specifically for mid-market</td></tr>
+          <tr><td>Free first assessment</td><td class="nx">$5,000–$25,000 discovery engagement</td><td class="ck">✓ Free 45-minute AI Opportunity Assessment</td></tr>
+          <tr><td>Accountable to your ROI</td><td class="nx">Activity-based billing — no outcome accountability</td><td class="ck">✓ Advisory structured around measurable milestones</td></tr>
+        </tbody>
+      </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap"><div class="cta-inner">
+      <div class="tag" style="justify-content:center;margin-bottom:14px">Start the conversation</div>
+      <h2 class="cta-title">45 minutes to find out which AI is right for your company.</h2>
+      <div class="cta-btns">
+        <a onclick="go('contact')" class="btn btn-gold btn-lg" style="cursor:pointer">Book Free Assessment</a>
+        <a onclick="go('clients')" class="btn btn-lg" style="cursor:pointer;background:transparent;color:#FFFFFF;border:1.5px solid rgba(255,255,255,.5);" onmouseover="this.style.borderColor='#C8920A';this.style.color='#C8920A'" onmouseout="this.style.borderColor='rgba(255,255,255,.5)';this.style.color='#FFFFFF'">How It Works</a>
+      </div>
+    </div></div>
+  </section>
+
+</div><!-- /about --><!-- ══════════════════════════════
+     HOW IT WORKS PAGE
+══════════════════════════════ -->
+<div class="pg" id="pg-clients">
+
+  <section class="pg-hero">
+    <div class="wrap"><div class="pg-hero__inner">
+      <div class="tag" style="margin-bottom:16px">How It Works</div>
+      <h1 class="pg-hero__title">From AI confusion to AI confidence — step by step.</h1>
+      <p class="pg-hero__sub">A clear, structured process that takes you from not knowing where to start to having the right AI tools running and delivering results in your business.</p>
+    </div></div>
+  </section>
+
+  <section class="client-journey">
+    <div class="wrap">
+
+      <div class="sh" style="margin-bottom:60px">
+        <div class="tag" style="justify-content:center;margin-bottom:14px">The Client Journey</div>
+        <h2 class="sh-title">Eight steps from discovery to expansion</h2>
+        <p class="sh-sub" style="color:var(--text-l)">Every client goes through this process — structured, proven, and designed to protect your investment at every stage.</p>
+      </div>
+
+      <!-- Flowing path steps -->
+      <div style="position:relative;max-width:900px;margin:0 auto;">
+
+        <!-- Vertical connecting line -->
+        <div style="position:absolute;left:50%;top:40px;bottom:40px;width:2px;background:linear-gradient(to bottom,var(--gold),var(--gold-d));transform:translateX(-50%);z-index:0;opacity:0.3;"></div>
+
+        <!-- Step 1 — LEFT -->
+        <div class="step-row step-left" style="display:flex;align-items:center;justify-content:flex-end;gap:24px;margin-bottom:32px;position:relative;z-index:1;">
+          <div style="background:#FFFFFF;border:1px solid var(--stone);border-radius:14px;padding:32px 36px;width:380px;flex-shrink:0;min-height:220px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 4px 20px rgba(11,22,40,.06);transition:all .3s;" onmouseover="this.style.borderColor='var(--gold)';this.style.boxShadow='0 8px 32px rgba(200,146,10,.12)'" onmouseout="this.style.borderColor='var(--stone)';this.style.boxShadow='0 4px 20px rgba(11,22,40,.06)'">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;color:var(--gold-d);letter-spacing:.1em;margin-bottom:10px;">STEP 1 · Week 1</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--ink);margin-bottom:12px;">Discovery Call</div>
+            <p style="font-size:15px;color:var(--text-l);line-height:1.75;margin:0;">45-minute deep-dive into your business, pain points, tech stack, and AI maturity. We listen first — no vendor recommendations at this stage.</p>
+          </div>
+          <!-- Zoom image -->
+          <div style="flex-shrink:0;border-radius:14px;overflow:hidden;box-shadow:0 8px 32px rgba(11,22,40,.15);width:380px;">
+            <div style="width:100%;height:220px;border-radius:inherit;background:linear-gradient(135deg,#1E2E45 0%,#0B1628 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;" aria-label="Discovery Call">
+      <div style="font-size:36px;">🏢</div>
+      <div style="font-size:12px;color:rgba(255,255,255,.4);font-family:'Outfit',sans-serif;">Discovery Call</div>
+    </div>
+          </div>
+        </div>
+
+        <!-- Step 2 — RIGHT -->
+        <div class="step-row step-right" style="display:flex;align-items:center;justify-content:flex-start;gap:24px;margin-bottom:32px;position:relative;z-index:1;">
+          <div style="flex-shrink:0;border-radius:14px;overflow:hidden;box-shadow:0 8px 32px rgba(11,22,40,.15);width:380px;">
+            <div style="width:100%;height:220px;border-radius:inherit;background:linear-gradient(135deg,#1E2E45 0%,#0B1628 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;" aria-label="AI Needs Assessment meeting">
+      <div style="font-size:36px;">🤝</div>
+      <div style="font-size:12px;color:rgba(255,255,255,.4);font-family:'Outfit',sans-serif;">AI Needs Assessment meeting</div>
+    </div>
+          </div>
+          <div style="background:#FFFFFF;border:1px solid var(--stone);border-radius:14px;padding:32px 36px;width:380px;flex-shrink:0;min-height:220px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 4px 20px rgba(11,22,40,.06);transition:all .3s;" onmouseover="this.style.borderColor='var(--gold)';this.style.boxShadow='0 8px 32px rgba(200,146,10,.12)'" onmouseout="this.style.borderColor='var(--stone)';this.style.boxShadow='0 4px 20px rgba(11,22,40,.06)'">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;color:var(--gold-d);letter-spacing:.1em;margin-bottom:10px;">STEP 2 · Week 1–2</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--ink);margin-bottom:12px;">AI Needs Assessment</div>
+            <p style="font-size:15px;color:var(--text-l);line-height:1.75;margin:0;">We map your business processes to AI opportunity areas, prioritized by ROI potential, implementation complexity, and organizational readiness.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 — LEFT -->
+        <div class="step-row step-left" style="display:flex;align-items:center;justify-content:flex-end;gap:24px;margin-bottom:32px;position:relative;z-index:1;">
+          <div style="background:#FFFFFF;border:1px solid var(--stone);border-radius:14px;padding:32px 36px;width:380px;flex-shrink:0;min-height:220px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 4px 20px rgba(11,22,40,.06);transition:all .3s;" onmouseover="this.style.borderColor='var(--gold)';this.style.boxShadow='0 8px 32px rgba(200,146,10,.12)'" onmouseout="this.style.borderColor='var(--stone)';this.style.boxShadow='0 4px 20px rgba(11,22,40,.06)'">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;color:var(--gold-d);letter-spacing:.1em;margin-bottom:10px;">STEP 3 · Week 2</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--ink);margin-bottom:12px;">Advisory Proposal</div>
+            <p style="font-size:15px;color:var(--text-l);line-height:1.75;margin:0;">A written proposal with your prioritized AI roadmap, 3–5 qualified vendor recommendations per area, estimated investment, and projected ROI.</p>
+          </div>
+          <div style="flex-shrink:0;border-radius:14px;overflow:hidden;box-shadow:0 8px 32px rgba(11,22,40,.15);width:380px;">
+            <div style="width:100%;height:220px;border-radius:inherit;background:linear-gradient(135deg,#1E2E45 0%,#0B1628 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;" aria-label="Advisory Proposal handoff">
+      <div style="font-size:36px;">🤝</div>
+      <div style="font-size:12px;color:rgba(255,255,255,.4);font-family:'Outfit',sans-serif;">Advisory Proposal handoff</div>
+    </div>
+          </div>
+        </div>
+
+        <!-- Step 4 — RIGHT -->
+        <div class="step-row step-right" style="display:flex;align-items:center;justify-content:flex-start;gap:24px;margin-bottom:32px;position:relative;z-index:1;">
+          <div style="flex-shrink:0;border-radius:14px;overflow:hidden;box-shadow:0 8px 32px rgba(11,22,40,.15);width:380px;">
+            <div style="width:100%;height:220px;border-radius:inherit;background:linear-gradient(135deg,#1E2E45 0%,#0B1628 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;" aria-label="Vendor Introduction">
+      <div style="font-size:36px;">🏢</div>
+      <div style="font-size:12px;color:rgba(255,255,255,.4);font-family:'Outfit',sans-serif;">Vendor Introduction</div>
+    </div>
+          </div>
+          <div style="background:#FFFFFF;border:1px solid var(--stone);border-radius:14px;padding:32px 36px;width:380px;flex-shrink:0;min-height:220px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 4px 20px rgba(11,22,40,.06);transition:all .3s;" onmouseover="this.style.borderColor='var(--gold)';this.style.boxShadow='0 8px 32px rgba(200,146,10,.12)'" onmouseout="this.style.borderColor='var(--stone)';this.style.boxShadow='0 4px 20px rgba(11,22,40,.06)'">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;color:var(--gold-d);letter-spacing:.1em;margin-bottom:10px;">STEP 4 · Week 3–4</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--ink);margin-bottom:12px;">Vendor Introductions</div>
+            <p style="font-size:15px;color:var(--text-l);line-height:1.75;margin:0;">We make warm introductions and sit in on vendor demos — ensuring you have an advisor in the room who understands your requirements, not just the vendor's pitch.</p>
+          </div>
+        </div>
+
+        <!-- Step 5 — LEFT -->
+        <div class="step-row step-left" style="display:flex;align-items:center;justify-content:flex-end;gap:24px;margin-bottom:32px;position:relative;z-index:1;">
+          <div style="background:#FFFFFF;border:1px solid var(--stone);border-radius:14px;padding:32px 36px;width:380px;flex-shrink:0;min-height:220px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 4px 20px rgba(11,22,40,.06);transition:all .3s;" onmouseover="this.style.borderColor='var(--gold)';this.style.boxShadow='0 8px 32px rgba(200,146,10,.12)'" onmouseout="this.style.borderColor='var(--stone)';this.style.boxShadow='0 4px 20px rgba(11,22,40,.06)'">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;color:var(--gold-d);letter-spacing:.1em;margin-bottom:10px;">STEP 5 · Month 1–2</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--ink);margin-bottom:12px;">Vendor Selection Support</div>
+            <p style="font-size:15px;color:var(--text-l);line-height:1.75;margin:0;">We help evaluate proposals, negotiate terms, and finalize selection. No financial preference between vendors — our recommendation is always fit-based.</p>
+          </div>
+          <div style="flex-shrink:0;border-radius:14px;overflow:hidden;box-shadow:0 8px 32px rgba(11,22,40,.15);width:380px;">
+            <div style="width:100%;height:220px;border-radius:inherit;background:linear-gradient(135deg,#1E2E45 0%,#0B1628 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;" aria-label="Vendor Selection Support">
+      <div style="font-size:36px;">🏢</div>
+      <div style="font-size:12px;color:rgba(255,255,255,.4);font-family:'Outfit',sans-serif;">Vendor Selection Support</div>
+    </div>
+          </div>
+        </div>
+
+        <!-- Step 6 — RIGHT -->
+        <div class="step-row step-right" style="display:flex;align-items:center;justify-content:flex-start;gap:24px;margin-bottom:32px;position:relative;z-index:1;">
+          <div style="flex-shrink:0;border-radius:14px;overflow:hidden;box-shadow:0 8px 32px rgba(11,22,40,.15);width:380px;">
+            <div style="width:100%;height:220px;border-radius:inherit;background:linear-gradient(135deg,#1E2E45 0%,#0B1628 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;" aria-label="Implementation Oversight">
+      <div style="font-size:36px;">🏢</div>
+      <div style="font-size:12px;color:rgba(255,255,255,.4);font-family:'Outfit',sans-serif;">Implementation Oversight</div>
+    </div>
+          </div>
+          <div style="background:#FFFFFF;border:1px solid var(--stone);border-radius:14px;padding:32px 36px;width:380px;flex-shrink:0;min-height:220px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 4px 20px rgba(11,22,40,.06);transition:all .3s;" onmouseover="this.style.borderColor='var(--gold)';this.style.boxShadow='0 8px 32px rgba(200,146,10,.12)'" onmouseout="this.style.borderColor='var(--stone)';this.style.boxShadow='0 4px 20px rgba(11,22,40,.06)'">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;color:var(--gold-d);letter-spacing:.1em;margin-bottom:10px;">STEP 6 · Month 2–6</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--ink);margin-bottom:12px;">Implementation Oversight</div>
+            <p style="font-size:15px;color:var(--text-l);line-height:1.75;margin:0;">We monitor vendor implementation on your behalf — ensuring commitments are met, timelines respected, and your business goals stay front and center.</p>
+          </div>
+        </div>
+
+        <!-- Step 7 — LEFT -->
+        <div class="step-row step-left" style="display:flex;align-items:center;justify-content:flex-end;gap:24px;margin-bottom:32px;position:relative;z-index:1;">
+          <div style="background:#FFFFFF;border:1px solid var(--stone);border-radius:14px;padding:32px 36px;width:380px;flex-shrink:0;min-height:220px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 4px 20px rgba(11,22,40,.06);transition:all .3s;" onmouseover="this.style.borderColor='var(--gold)';this.style.boxShadow='0 8px 32px rgba(200,146,10,.12)'" onmouseout="this.style.borderColor='var(--stone)';this.style.boxShadow='0 4px 20px rgba(11,22,40,.06)'">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;color:var(--gold-d);letter-spacing:.1em;margin-bottom:10px;">STEP 7 · Month 6+</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:var(--ink);margin-bottom:12px;">Ongoing Advisory</div>
+            <p style="font-size:15px;color:var(--text-l);line-height:1.75;margin:0;">Quarterly AI audits, new solution recommendations as your needs evolve, competitive AI intelligence for your industry, and strategic AI planning.</p>
+          </div>
+          <div style="flex-shrink:0;border-radius:14px;overflow:hidden;box-shadow:0 8px 32px rgba(11,22,40,.15);width:380px;">
+            <div style="width:100%;height:220px;border-radius:inherit;background:linear-gradient(135deg,#1E2E45 0%,#0B1628 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;" aria-label="Ongoing Advisory">
+      <div style="font-size:36px;">🤝</div>
+      <div style="font-size:12px;color:rgba(255,255,255,.4);font-family:'Outfit',sans-serif;">Ongoing Advisory</div>
+    </div>
+          </div>
+        </div>
+
+        <!-- Step 8 — RIGHT (final, gold highlight) -->
+        <div class="step-row step-right" style="display:flex;align-items:center;justify-content:flex-start;gap:24px;margin-bottom:0;position:relative;z-index:1;">
+          <div style="flex-shrink:0;border-radius:14px;overflow:hidden;box-shadow:0 8px 32px rgba(11,22,40,.15);width:380px;">
+            <div style="width:100%;height:220px;border-radius:inherit;background:linear-gradient(135deg,#1E2E45 0%,#0B1628 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;" aria-label="Stack Expansion">
+      <div style="font-size:36px;">🏢</div>
+      <div style="font-size:12px;color:rgba(255,255,255,.4);font-family:'Outfit',sans-serif;">Stack Expansion</div>
+    </div>
+          </div>
+          <div style="background:var(--ink);border:1px solid var(--gold);border-radius:14px;padding:32px 36px;width:380px;flex-shrink:0;min-height:220px;display:flex;flex-direction:column;justify-content:center;box-shadow:0 8px 32px rgba(200,146,10,.2);">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;color:var(--gold);letter-spacing:.1em;margin-bottom:10px;">STEP 8 · Ongoing</div>
+            <div style="font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:700;color:#FFFFFF;margin-bottom:12px;">Stack Expansion</div>
+            <p style="font-size:15px;color:rgba(255,255,255,.65);line-height:1.75;margin:0;">The average HA-AI client expands from 2 vendor relationships at Month 6 to 4+ at Month 18 — each guided by the same rigorous process that started the relationship.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="industries-deep">
+    <div class="wrap">
+      <div class="sh" style="margin-bottom:0">
+        <div class="tag" style="justify-content:center;margin-bottom:14px">Industry Coverage</div>
+        <h2 class="sh-title">Deep expertise across 20 verticals</h2>
+        <p class="sh-sub">Every industry has unique AI compliance requirements, integration realities, and vendor ecosystem. Our advisors carry deep vertical knowledge in every sector we serve.</p>
+      </div>
+      <div class="ind-grid">
+        <div class="ind-item"><span>🏥</span>Healthcare &amp; Life Sciences</div>
+        <div class="ind-item"><span>🏦</span>Financial Services</div>
+        <div class="ind-item"><span>🛍️</span>Retail &amp; E-Commerce</div>
+        <div class="ind-item"><span>🏭</span>Manufacturing &amp; Industrial</div>
+        <div class="ind-item"><span>✈️</span>Aerospace &amp; Defense</div>
+        <div class="ind-item"><span>📡</span>Telecommunications</div>
+        <div class="ind-item"><span>🏗️</span>Real Estate &amp; Construction</div>
+        <div class="ind-item"><span>🎓</span>Education &amp; EdTech</div>
+        <div class="ind-item"><span>🔒</span>Cybersecurity &amp; Tech Services</div>
+        <div class="ind-item"><span>🚚</span>Logistics &amp; Supply Chain</div>
+        <div class="ind-item"><span>⚡</span>Energy &amp; Utilities</div>
+        <div class="ind-item"><span>💼</span>Professional Services</div>
+        <div class="ind-item"><span>🏨</span>Hospitality &amp; Travel</div>
+        <div class="ind-item"><span>🚗</span>Automotive &amp; Mobility</div>
+        <div class="ind-item"><span>🎬</span>Media &amp; Entertainment</div>
+        <div class="ind-item"><span>💊</span>Pharma &amp; Biotech</div>
+        <div class="ind-item"><span>🏛️</span>Government &amp; Public Sector</div>
+        <div class="ind-item"><span>🌾</span>Agriculture &amp; Food</div>
+        <div class="ind-item"><span>🛡️</span>Insurance</div>
+        <div class="ind-item"><span>🔬</span>Research &amp; Development</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap"><div class="cta-inner">
+      <div class="tag" style="justify-content:center;margin-bottom:14px">Ready to start?</div>
+      <h2 class="cta-title">Your free assessment is the first step.</h2>
+      <p class="cta-sub">45 minutes. We assess your business, identify your highest-ROI AI applications, and give you a clear starting point — at no cost.</p>
+      <div class="cta-btns">
+        <a onclick="go('contact')" class="btn btn-gold btn-lg" style="cursor:pointer">Book Free Assessment</a>
+        <a onclick="go('pricing')" class="btn btn-lg" style="cursor:pointer;background:transparent;color:#FFFFFF;border:1.5px solid rgba(255,255,255,.5);" onmouseover="this.style.borderColor='#C8920A';this.style.color='#C8920A'" onmouseout="this.style.borderColor='rgba(255,255,255,.5)';this.style.color='#FFFFFF'">See Pricing</a>
+      </div>
+    </div></div>
+  </section>
+
+</div><!-- /clients -->
+
+
+<!-- ══════════════════════════════
+     PRICING PAGE
+══════════════════════════════ -->
+<div class="pg" id="pg-pricing">
+
+  <section class="pg-hero">
+    <div class="wrap"><div class="pg-hero__inner">
+      <div class="tag" style="margin-bottom:16px">Advisory Pricing</div>
+      <h1 class="pg-hero__title">Transparent pricing. No surprises.</h1>
+      <p class="pg-hero__sub">Every engagement starts with a free AI Opportunity Assessment. From there, we offer monthly advisory retainers matched to your company's size, AI maturity, and goals.</p>
+    </div></div>
+  </section>
+
+  <section class="pricing-intro">
+    <div class="wrap">
+      <div class="sh" style="margin-bottom:24px">
+        <div class="tag" style="justify-content:center;margin-bottom:14px">Always Starts Free</div>
+        <h2 class="sh-title" style="color:var(--text)">A free assessment before any commitment.</h2>
+        <p class="sh-sub" style="color:var(--text-l)">You don't pay anything until you've seen our work, understood the opportunity, and decided it's the right fit for your company.</p>
+      </div>
+      <div class="pricing-note">
+        <strong>Free AI Opportunity Assessment — 45 minutes.</strong> We review your business, benchmark you against AI-leading peers in your industry, and identify your 2–3 highest-ROI AI applications with specific projections. No fee, no obligation, no vendor pitch. You walk away with clarity — whether you hire us or not.
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing-tiers">
+    <div class="wrap">
+      <div class="sh" style="margin-bottom:24px;text-align:center">
+        <div class="tag" style="justify-content:center;margin-bottom:14px">Monthly Advisory Retainers</div>
+        <h2 class="sh-title" style="color:var(--text)">Four tiers. One for every stage.</h2>
+        <p class="sh-sub" style="color:var(--text-l)">All retainers include access to the full HA-AI Vendor Marketplace, ongoing advisory sessions, and your dedicated Human Advisor AI advisor.</p>
+      </div>
+      <div class="tier-cards">
+        <div class="tier">
+          <div class="tier__badge">Starter</div>
+          <div class="tier__name">Starter Advisory</div>
+          <div class="tier__price">$1,500</div>
+          <div class="tier__per">per month</div>
+          <div class="tier__divider"></div>
+          <div class="tier__includes">What's included</div>
+          <ul class="tier__list">
+            <li>Monthly AI strategy check-in</li>
+            <li>Quarterly AI audit &amp; roadmap review</li>
+            <li>Up to 3 vendor recommendations per year</li>
+            <li>Access to full HA-AI Vendor Marketplace</li>
+            <li>Dedicated advisor — one industry vertical</li>
+          </ul>
+          <a onclick="go('contact')" class="tier__cta" style="cursor:pointer">Get Started</a>
+        </div>
+        <div class="tier tier--featured">
+          <div class="tier__badge">Most Popular</div>
+          <div class="tier__name">Growth Advisory</div>
+          <div class="tier__price">$2,500</div>
+          <div class="tier__per">per month</div>
+          <div class="tier__divider"></div>
+          <div class="tier__includes">What's included</div>
+          <ul class="tier__list">
+            <li>Bi-weekly advisory sessions</li>
+            <li>Quarterly AI audit &amp; roadmap</li>
+            <li>Unlimited vendor recommendations</li>
+            <li>Implementation oversight support</li>
+            <li>Vendor negotiation assistance</li>
+            <li>Full marketplace access — all verticals</li>
+          </ul>
+          <a onclick="go('contact')" class="tier__cta" style="cursor:pointer">Get Started</a>
+        </div>
+        <div class="tier">
+          <div class="tier__badge">Executive</div>
+          <div class="tier__name">Executive Advisory</div>
+          <div class="tier__price">$3,500</div>
+          <div class="tier__per">per month</div>
+          <div class="tier__divider"></div>
+          <div class="tier__includes">What's included</div>
+          <ul class="tier__list">
+            <li>Weekly advisory sessions</li>
+            <li>Quarterly board-level AI report</li>
+            <li>Strategic AI roadmap &amp; planning</li>
+            <li>Priority vendor deal support</li>
+            <li>Competitive AI intelligence</li>
+            <li>Full marketplace access — all verticals</li>
+          </ul>
+          <a onclick="go('contact')" class="tier__cta" style="cursor:pointer">Get Started</a>
+        </div>
+        <div class="tier">
+          <div class="tier__badge">Enterprise</div>
+          <div class="tier__name">Enterprise Advisory</div>
+          <div class="tier__price">$5,000+</div>
+          <div class="tier__per">per month</div>
+          <div class="tier__divider"></div>
+          <div class="tier__includes">What's included</div>
+          <ul class="tier__list">
+            <li>Full-time virtual AI advisory</li>
+            <li>Monthly executive presentation</li>
+            <li>Custom AI roadmap &amp; strategy</li>
+            <li>Competitive intelligence reports</li>
+            <li>Dedicated senior advisor team</li>
+            <li>Full marketplace + custom vendor sourcing</li>
+          </ul>
+          <a onclick="go('contact')" class="tier__cta" style="cursor:pointer">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing-vendor">
+    <div class="wrap">
+      <div class="sh" style="margin-bottom:0;text-align:center">
+        <div class="tag" style="justify-content:center;margin-bottom:14px">How Our Marketplace Works</div>
+        <h2 class="sh-title" style="color:var(--text)">Quality vendors. Transparent relationships.</h2>
+        <p class="sh-sub" style="color:var(--text-l)">Our Vendor Marketplace is built on rigorous standards. Here's exactly how it works.</p>
+      </div>
+      <div class="vendor-note">
+        <div class="vn-card">
+          <div class="vn-ico">🏆</div>
+          <div class="vn-title">Vendor Qualification First</div>
+          <p class="vn-body">Every vendor in the HA-AI Marketplace has earned their listing. We conduct a multi-stage qualification: technology performance validation, mid-market fit testing, industry certification, and reference checks. Vendors pay a certification and listing fee to be included, and are monitored continuously. Underperforming vendors are removed. You benefit from that filter — only best-in-class options ever reach you.</p>
+        </div>
+        <div class="vn-card">
+          <div class="vn-ico">🤝</div>
+          <div class="vn-title">Commercial Transparency</div>
+          <p class="vn-body">When your company purchases from a vendor in our Marketplace, we receive a referral fee from that vendor. This is how our Marketplace model works, and we're transparent about it. Our vendor recommendations are driven by your fit first — we recommend the right vendor for your specific needs, and our structured qualification process ensures every option we present is genuinely worthy of consideration. Your advisory retainer covers all advisory services regardless of vendor activity.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap"><div class="cta-inner">
+      <div class="tag" style="justify-content:center;margin-bottom:14px">Start with free</div>
+      <h2 class="cta-title">Book your free assessment before committing to anything.</h2>
+      <p class="cta-sub">See our work, understand the opportunity for your business, and decide if we're the right fit — all before signing anything.</p>
+      <div class="cta-btns">
+        <a onclick="go('contact')" class="btn btn-gold btn-lg" style="cursor:pointer">Book Free Assessment</a>
+      </div>
+    </div></div>
+  </section>
+
+</div><!-- /pricing -->
+
+
+<!-- ══════════════════════════════
+     CONTACT PAGE
+══════════════════════════════ -->
+<div class="pg" id="pg-contact">
+
+  <section class="pg-hero" style="padding-bottom:60px">
+    <div class="wrap"><div class="pg-hero__inner">
+      <div class="tag" style="margin-bottom:16px">Get in Touch</div>
+      <h1 class="pg-hero__title">Let's find the right AI for your business.</h1>
+      <p class="pg-hero__sub">Book a free AI Opportunity Assessment or start a conversation about your specific situation. We respond within one business day.</p>
+    </div></div>
+  </section>
+
+  <section class="contact-section">
+    <div class="wrap">
+
+      <!-- Book a Meeting Section -->
+      <div style="background:var(--ink);border-radius:16px;padding:48px 56px;margin-bottom:56px;display:flex;align-items:center;justify-content:space-between;gap:48px;flex-wrap:wrap;">
+        <div style="flex:1;min-width:280px;">
+          <div class="tag" style="margin-bottom:14px;color:var(--gold);">
+            <span style="display:block;width:28px;height:1.5px;background:var(--gold);margin-right:10px;"></span>
+            Book a Meeting
+          </div>
+          <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(26px,3vw,38px);font-weight:700;color:#FFFFFF;line-height:1.15;margin:0 0 14px;">Schedule your free <em style="color:var(--gold);font-style:italic;">AI Opportunity Assessment</em></h2>
+          <p style="font-size:15px;color:rgba(255,255,255,.6);line-height:1.75;margin:0 0 28px;max-width:480px;">Pick a time that works for you. Our 45-minute assessment is free, no obligation, and gives you a clear AI roadmap for your business.</p>
+          <div style="display:flex;gap:16px;flex-wrap:wrap;">
+            <div style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.6);font-size:13px;">
+              <span style="width:32px;height:32px;border-radius:50%;background:rgba(200,146,10,.15);border:1px solid rgba(200,146,10,.3);display:flex;align-items:center;justify-content:center;font-size:15px;">⏱</span>
+              45 minutes
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.6);font-size:13px;">
+              <span style="width:32px;height:32px;border-radius:50%;background:rgba(200,146,10,.15);border:1px solid rgba(200,146,10,.3);display:flex;align-items:center;justify-content:center;font-size:15px;">🎥</span>
+              Video call
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.6);font-size:13px;">
+              <span style="width:32px;height:32px;border-radius:50%;background:rgba(200,146,10,.15);border:1px solid rgba(200,146,10,.3);display:flex;align-items:center;justify-content:center;font-size:15px;">✓</span>
+              Free, no obligation
+            </div>
+          </div>
+        </div>
+        <div style="flex-shrink:0;">
+          <a href="https://calendly.com/humanadvisorai" target="_blank" style="display:inline-flex;align-items:center;gap:12px;background:var(--gold);color:var(--ink);font-family:'Outfit',sans-serif;font-size:16px;font-weight:700;padding:18px 36px;border-radius:8px;text-decoration:none;transition:all .2s;" onmouseover="this.style.background='#D4A843';this.style.transform='translateY(-2px)'" onmouseout="this.style.background='var(--gold)';this.style.transform='translateY(0)'">
+            📅 Book a Time
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </a>
+          <p style="font-size:12px;color:rgba(255,255,255,.35);margin:12px 0 0;text-align:center;">Opens Calendly — choose any available slot</p>
+        </div>
+      </div>
+
+      <div class="contact-grid">
+        <div>
+          <div class="tag" style="margin-bottom:14px">Choose Your Path</div>
+          <div class="contact-info-title">What are you looking for?</div>
+          <p class="contact-info-desc">Tell us where you are and what you need. The right advisor will follow up within one business day.</p>
+          <div class="copts">
+            <div class="copt"><div class="copt-ico">🔍</div><div><div class="copt-t">Free AI Opportunity Assessment</div><div class="copt-d">45 minutes. Identify your highest-ROI AI applications with specific projections. Free, no obligation.</div></div></div>
+            <div class="copt"><div class="copt-ico">🗺️</div><div><div class="copt-t">Start Monthly Advisory</div><div class="copt-d">Ready to work with an HA-AI advisor? Let's match you to the right tier and get started.</div></div></div>
+            <div class="copt"><div class="copt-ico">🏢</div><div><div class="copt-t">Enterprise Inquiry</div><div class="copt-d">Larger organization or complex multi-department AI strategy? Let's discuss a custom engagement.</div></div></div>
+          </div>
+        </div>
+        <div class="form-card">
+          <div class="form-t">Send us a message</div>
+          <p class="form-s">We respond within 1 business day. Fields marked * are required.</p>
+          <div class="form-row">
+            <div class="fg"><label class="fl">First Name *</label><input type="text" class="fi" placeholder="First name"></div>
+            <div class="fg"><label class="fl">Last Name *</label><input type="text" class="fi" placeholder="Last name"></div>
+          </div>
+          <div class="form-row">
+            <div class="fg"><label class="fl">Work Email *</label><input type="email" class="fi" placeholder="you@company.com"></div>
+            <div class="fg"><label class="fl">Phone</label><input type="tel" class="fi" placeholder="(555) 000-0000"></div>
+          </div>
+          <div class="fg"><label class="fl">Company Name</label><input type="text" class="fi" placeholder="Your company"></div>
+          <div class="fg">
+            <label class="fl">I'm Looking For... *</label>
+            <select class="fsel">
+              <option value="">Select one</option>
+              <option>Free AI Opportunity Assessment</option>
+              <option>Starter Advisory ($1,500/mo)</option>
+              <option>Growth Advisory ($2,500/mo)</option>
+              <option>Executive Advisory ($3,500/mo)</option>
+              <option>Enterprise Advisory ($5,000+/mo)</option>
+              <option>General Inquiry</option>
+            </select>
+          </div>
+          <div class="fg">
+            <label class="fl">Your Industry</label>
+            <select class="fsel">
+              <option value="">Select your industry</option>
+              <option>Healthcare &amp; Life Sciences</option>
+              <option>Financial Services &amp; Banking</option>
+              <option>Retail &amp; E-Commerce</option>
+              <option>Manufacturing &amp; Industrial</option>
+              <option>Aerospace &amp; Defense</option>
+              <option>Telecommunications</option>
+              <option>Real Estate &amp; Construction</option>
+              <option>Education &amp; EdTech</option>
+              <option>Cybersecurity &amp; Tech Services</option>
+              <option>Logistics &amp; Supply Chain</option>
+              <option>Energy &amp; Utilities</option>
+              <option>Professional Services</option>
+              <option>Hospitality &amp; Travel</option>
+              <option>Automotive &amp; Mobility</option>
+              <option>Media &amp; Entertainment</option>
+              <option>Pharma &amp; Biotech</option>
+              <option>Government &amp; Public Sector</option>
+              <option>Agriculture &amp; Food</option>
+              <option>Insurance</option>
+              <option>Research &amp; Development</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="fg"><label class="fl">Tell Us About Your Situation</label><textarea class="fta" placeholder="What's your biggest AI challenge right now? What are you hoping to accomplish?"></textarea></div>
+          <div class="fcheck">
+            <input type="checkbox" id="consent">
+            <label for="consent">I agree to receive communications from Human Advisor AI. We do not sell or share your contact information. Unsubscribe anytime.</label>
+          </div>
+          <button class="fsub" id="fsub" onclick="submitForm()">
+            Send Message
+            <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /contact -->
+
+
+<!-- FOOTER -->
+<footer class="footer" id="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <div class="footer__brand">
+        <span style="font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:700;color:#fff;letter-spacing:-.02em;line-height:1;">Human<br><span style="color:#C8920A;">Advisor AI</span></span>
+      </div>
+        <p class="footer__tagline">The Human Side of AI — helping mid-market companies find, evaluate, and implement the right AI solutions from a curated marketplace of qualified vendors.</p>
+        <a onclick="go('contact')" class="btn btn-gold btn-sm" style="cursor:pointer;margin-top:4px">Book Free Assessment</a>
+      </div>
+      <div>
+        <div class="footer__col-t">Company</div>
+        <ul class="footer__links">
+          <li><a onclick="go('about')">About Us</a></li>
+          <li><a onclick="go('about')">Our Story</a></li>
+          <li><a onclick="go('about')">How We're Different</a></li>
+          <li><a onclick="go('contact')">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-t">Services</div>
+        <ul class="footer__links">
+          <li><a onclick="go('clients')">How It Works</a></li>
+          <li><a onclick="go('clients')">The Client Journey</a></li>
+          <li><a onclick="go('clients')">Industry Verticals</a></li>
+          <li><a onclick="go('pricing')">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer__col-t">Get Started</div>
+        <ul class="footer__links">
+          <li><a onclick="go('contact')">Free AI Assessment</a></li>
+          <li><a onclick="go('pricing')">Advisory Tiers</a></li>
+          <li><a onclick="go('contact')">Enterprise Inquiry</a></li>
+          <li><a href="https://humanadvisor.ai" target="_blank">humanadvisor.ai</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="footer__copy">© 2026 Human Advisor AI USA LLC · humanadvisor.ai · All rights reserved</div>
+      <div class="footer__legal">
+        <a>Privacy Policy</a>
+        <a>Terms of Use</a>
+        <a>Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+
